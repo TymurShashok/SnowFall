@@ -30,8 +30,6 @@
             .           *         .            *         .
 ```
 
-> 💡 *Tip: You can replace the text block above with a real recording of your terminal (`![Demo](assets/demo.gif)`).*
-
 ---
 
 ## ✨ Features
